@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .header {
+            text-align: center;
+            background-color: yellowgreen;
+        }
+
+        h1 {
+            color: black;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        th {
+            background-color: orange;
+        }
+
+        .syntax {
+            text-align: center;
+        }
+
+        .syntax img {
+            width: 400px;
+            height: 200px;
+        }
+
+        .components {
+            text-align: center;
+        }
+
+        .components ul {
+            display: inline-block;
+            text-align: left;
+            list-style-type: disc;
+        }
+    </style>
+</head>
+<body>
+<a href="index.html">Go to the home page</a>
+    <div class="header">
+        <hr>
+        <h1>Internal CSS</h1>
+        <hr>
+    </div>
+
+    <br>
+
+    <table>
+        <tr>
+            <th>Features</th>
+            <th>Internal CSS</th>
+        </tr>
+
+        <tr>
+            <td><b>Location</b></td>
+            <td>Inside the style  tag in the head  section</td>
+        </tr>
+
+        <tr>
+            <td><b>Priority</b></td>
+            <td>Lower than Inline CSS, Higher than External CSS (if loaded earlier)</td>
+        </tr>
+
+        <tr>
+            <td><b>Best For</b></td>
+            <td>Styling a single web page</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <div class="syntax">
+        <h3>Syntax</h3>
+        <img src="img3.jpeg" alt="Internal CSS Syntax">
+    </div>
+
+    <br>
+
+    <div class="components">
+        <h3>Syntax Components</h3>
+
+        <ul>
+            <li><b>Tag:</b> Used inside the head section to write CSS.</li>
+            <li><b>Selector:</b> Selects the HTML element to style (e.g., h1, p, table).</li>
+            <li><b>Property:</b> The CSS property to change (e.g.color ,font-size).</li>
+            <li><b>Colon (:):</b> Separates the property from its value.</li>
+            <li><b>Semicolon (;):</b> Separates multiple CSS declarations.</li>
+            <li><b>Curly Braces ({ }):</b> Enclose all CSS declarations for a selector.</li>
+        </ul>
+    </div>
+
+</body>
+</html>

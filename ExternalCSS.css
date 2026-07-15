@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    text-align: center;
+    background-color: yellowgreen;
+}
+
+.header h1 {
+    color: black;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+th {
+    background-color: orange;
+}
+
+.syntax {
+    text-align: center;
+}
+
+.syntax img {
+    width: 300px;
+    height: 200px;
+}
+
+.components {
+    text-align: center;
+}
+
+.components ul {
+    display: inline-block;
+    text-align: left;
+    list-style-type: disc;
+}
